@@ -1,0 +1,28 @@
+{
+  "name": "stock-analysis",
+  "version": "1.0.0",
+  "description": "Stock Analysis and AI Prediction Platform",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev:server": "node --watch server.js",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "technicalindicators": "^3.1.0",
+    "yahoo-finance2": "^3.13.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
